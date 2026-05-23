@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Tong
 
-<!--
-**ssyzt6/ssyzt6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an engineering student interested in robotics, embodied AI, ROS2, Python SDKs, and intelligent control systems.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I focus on how robots can move from low-level control to high-level task intelligence.  
+My current interests include robot task planning, ROS2 communication, Python SDK-based robot control, and engineering system integration.
+
+## Featured Projects
+
+### Project Week Engineering Project
+An engineering project involving project planning, technical documentation, implementation, and final project presentation.
+
+- Organized project files into a clean GitHub repository
+- Created technical documentation and project report
+- Practiced engineering project management and communication
+- Built a portfolio-ready project structure
+
+Repository: `https://github.com/ssyzt6/week-vi-robotics-project`
+
+## Technical Skills
+
+- Python
+- C / C++
+- ROS2
+- LaTeX
+- Raspberry Pi
+- OpenCV
+- Engineering documentation
+
+## Current Learning Direction
+
+- ROS2 topics, services, and actions
+- Python SDK control for quadruped robots
+- Embodied AI system design
+- LLM-based task planning for robots
+
+## Contact
+
+- GitHub: `https://github.com/ssyzt6`
